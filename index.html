@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CAS Calendar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap topbar">
+      <h1>CAS Calendar</h1>
+      <div class="spacer"></div>
+      <div class="toolbar">
+        <button id="prevBtn" aria-label="Previous Month">◀</button>
+        <input id="monthPicker" type="month" />
+        <button id="nextBtn" aria-label="Next Month">▶</button>
+        <button id="todayBtn">Today</button>
+        <button id="printBtn">Print</button>
+        <button id="exportBtn">Export</button>
+        <label class="btn" for="importFile">Import<input id="importFile" type="file" accept="application/json" style="display:none"/></label>
+        <button id="clearBtn" class="danger">Clear Month</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="calendar-meta">
+      <div class="month-title" id="monthTitle">Month YYYY</div>
+      <div class="legend">
+        <span><span class="dot" style="background:var(--cas-cre)"></span>Creativity</span>
+        <span><span class="dot" style="background:var(--cas-act)"></span>Activity</span>
+        <span><span class="dot" style="background:var(--cas-ser)"></span>Service</span>
+      </div>
+    </div>
+
+    <section id="calendar" class="grid" aria-live="polite" aria-label="Calendar"></section>
+
+    <div class="footer">
+      <div>
+        <strong>Tips:</strong> Click any day to add notes. Use the left column each week for your 3 CAS reflections. Everything saves automatically to this browser.
+      </div>
+      <div class="right">
+        <span>Local-only storage</span>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
